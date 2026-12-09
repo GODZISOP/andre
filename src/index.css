@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #f4f5f7;
+    color: #0b0e14;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.hero-cobalt-bg {
+  background: radial-gradient(circle at 52% 44%, #1049c6 0%, #0a3494 48%, #051d59 100%);
+}
+
+.cobalt-badge-bg {
+  background: linear-gradient(155deg, #07266e 0%, #1148c4 60%, #1757e3 100%);
+}
+
+.clip-notch-tr {
+  clip-path: url(#notch-top-right);
+}
+
+.clip-notch-coach {
+  clip-path: url(#notch-coach-card);
+}
+
+.clip-notch-pro {
+  clip-path: url(#notch-pro-card);
+}
+
+.clip-notch-stat {
+  clip-path: url(#notch-stat-badge);
+}
+
+/* Hide scrollbars cleanly for horizontal sliders */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

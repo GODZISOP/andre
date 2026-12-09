@@ -6,22 +6,22 @@ const EASE_OUT_EXPO: [number, number, number, number] = [0.16, 1, 0.3, 1]
 
 const facilities = [
   {
-    title: 'Machine Floor',
-    description: 'Treadmills, cable stations and plate-loaded machines built for serious strength progression.',
+    title: 'Beginner Workouts',
+    description: 'Easy-to-follow back, chest, push & pull routines with clear sets, reps, and video form cues.',
     image: '/images/facility-strength.jpg',
-    tag: '01 · Strength',
+    tag: '01 · Training',
   },
   {
-    title: 'Conditioning Zone',
-    description: 'A high-output studio with spin bikes, rowers and air bikes for metabolic conditioning.',
+    title: 'Calories & Meal Prep',
+    description: 'Practical protein-first meal prep and honest calorie awareness without cutting out foods you love.',
     image: '/images/facility-conditioning.jpg',
-    tag: '02 · Conditioning',
+    tag: '02 · Nutrition',
   },
   {
-    title: 'Recovery Lab',
-    description: 'Cold plunge, infrared sauna and dedicated mobility turf so you bounce back faster.',
+    title: '1-on-1 Strategy Calls',
+    description: 'Direct check-ins with André to fix plateaus, rebuild consistency, and stay on track.',
     image: '/images/facility-recovery.jpg',
-    tag: '03 · Recovery',
+    tag: '03 · Accountability',
   },
 ]
 
@@ -50,12 +50,12 @@ export function FacilitiesSection() {
         >
           <div>
             <h2 className="font-display text-[38px] sm:text-[46px] lg:text-[52px] font-normal leading-[1.03] tracking-[-0.035em] text-[#0b0e14]">
-              Take A Tour Of
+              What&apos;s Inside
               <br />
-              Our Facilities
+              Your Coaching
             </h2>
             <p className="mt-5 text-[14px] leading-relaxed text-[#6b7280] max-w-[330px]">
-              Open 24/7 with a free-weight floor, a turf sled track and a full recovery lab — everything you need to train without limits.
+              No complicated fluff — just simple beginner-friendly workouts, sustainable meal prep, and direct 1-on-1 accountability with André.
             </p>
           </div>
 

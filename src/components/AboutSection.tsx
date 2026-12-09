@@ -2,25 +2,25 @@ import { useRef } from 'react'
 import { motion, useScroll, useSpring, useTransform, type MotionValue } from 'motion/react'
 
 const headlineWords =
-  'A strength and conditioning club where every session is coached, every rep is tracked, and every member trains with purpose.'.split(
+  'Personal 1-on-1 fitness and nutrition coaching built for real life, where workouts stay simple and you just have to start.'.split(
     ' '
   )
 
 const pillars = [
   {
     num: '01',
-    title: 'Coached, not crowded',
-    desc: 'Roster spots are capped and every training block is personally reviewed by Andre, so someone is watching your form on every lift.',
+    title: 'Beginner-friendly strength plans',
+    desc: 'Clear, structured routines like easy back and chest splits with exact sets, reps, and form guidance — zero gym intimidation.',
   },
   {
     num: '02',
-    title: 'Progress you can see',
-    desc: 'Monthly check-ins, body-composition benchmarks, and logged sessions show exactly what is improving — strength, physique, conditioning.',
+    title: 'Calories & meal prep without guessing',
+    desc: 'Learn why hidden calories stall weight loss, build simple high-protein meals, and hit your goals without cutting out foods you enjoy.',
   },
   {
     num: '03',
-    title: 'Open when you are',
-    desc: 'Train on your schedule in Los Angeles or anywhere worldwide with structured app tracking, video form feedback, and 24/7 coach support.',
+    title: 'A routine for when you fall off',
+    desc: 'Weekly 1-on-1 accountability and habit resets so one busy week or missed workout never turns into quitting.',
   },
 ]
 
@@ -152,7 +152,7 @@ export function AboutSection() {
               />
               <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#04143b]/80 to-transparent" />
               <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between text-[11px] font-medium tracking-wider uppercase text-white/80">
-                <span>Est. 2019 · Los Angeles</span>
+                <span>1-on-1 Online Coaching</span>
                 <span>@first_reps_fit</span>
               </div>
             </motion.div>

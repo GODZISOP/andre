@@ -6,34 +6,34 @@ const EASE_OUT_EXPO: [number, number, number, number] = [0.16, 1, 0.3, 1]
 
 const coachSlides = [
   {
-    name: 'Andre Eduardo',
-    specialty: 'Strength & Hypertrophy',
+    name: 'André Eduardo',
+    specialty: 'Beginner Strength & Form',
     image: '/images/coach-andre-1.jpg',
-    bio: 'Progressive overload & aesthetic physique architecture.',
+    bio: 'Simple push, pull, back & chest splits built for real progress.',
     line1Muted: 'Skilled ',
     line1Bold: 'Quality-',
     line2Bold: 'Focused ',
-    line2Muted: 'Instructor',
+    line2Muted: 'Coaching',
   },
   {
-    name: 'Andre Eduardo',
-    specialty: 'Conditioning & Mobility',
+    name: 'André Eduardo',
+    specialty: 'Nutrition & Meal Prep',
     image: '/images/coach-andre-2.jpg',
-    bio: 'Athletic stamina, core power & joint longevity.',
-    line1Muted: 'Driven ',
-    line1Bold: 'Results-',
-    line2Bold: 'First ',
-    line2Muted: 'Conditioning',
+    bio: 'Honest calorie awareness, protein targets & easy meal prep.',
+    line1Muted: 'Simple ',
+    line1Bold: 'Calorie-',
+    line2Bold: 'Smart ',
+    line2Muted: 'Nutrition',
   },
   {
-    name: 'Andre Eduardo',
-    specialty: '1-on-1 Transformation',
+    name: 'André Eduardo',
+    specialty: '1-on-1 Strategy & Mindset',
     image: '/images/coach-andre-3.jpg',
-    bio: 'Custom macros, weekly check-ins & video form audits.',
+    bio: 'No excuses — weekly check-ins & routine resets that stick.',
     line1Muted: 'Custom ',
-    line1Bold: 'Science-',
-    line2Bold: 'Built ',
-    line2Muted: 'Performance',
+    line1Bold: 'Habit-',
+    line2Bold: 'Driven ',
+    line2Muted: 'Results',
   },
 ]
 
@@ -117,7 +117,7 @@ export function CoachShowcase() {
             100%
           </div>
           <p className="text-[12px] leading-snug text-white/80 max-w-[155px]">
-            Certified, full-time and on the floor
+            Personal 1-on-1 coaching, nutrition &amp; accountability
           </p>
         </motion.div>
 
@@ -137,7 +137,7 @@ export function CoachShowcase() {
               Results You Can Actually Measure
             </h3>
             <p className="text-[13px] sm:text-[14px] leading-relaxed text-[#4b5563]">
-              Join athletes who train with Andre — Programs Built on Science, Backed by Progress Tracking, and Coached by a Pro.
+              Train with André Eduardo — easy-to-follow beginner workouts, realistic calorie &amp; meal prep coaching, and 1-on-1 strategy calls.
             </p>
           </div>
         </motion.div>

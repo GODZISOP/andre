@@ -78,10 +78,18 @@ export function TrialModal({ isOpen, selectedPlan, onClose }: TrialModalProps) {
               {selectedPlan}
             </span>
             <h3 className="font-display text-2xl sm:text-[28px] font-semibold tracking-[-0.02em] text-[#0b0e14] mb-1.5">
-              Start Training With Andre
+              Start 1-on-1 Coaching With André
             </h3>
-            <p className="text-[13px] text-[#6b7280] mb-6">
-              Drop your details below to book your intro consultation and custom baseline assessment.
+            <p className="text-[13px] text-[#6b7280] mb-4">
+              Drop your details below or{' '}
+              <a
+                href="https://calendly.com/irlbuild/one-on-one-strategy-call"
+                target="_blank"
+                rel="noreferrer"
+                className="font-semibold text-[#1148c4] hover:underline"
+              >
+                book your Strategy Call directly on Calendly →
+              </a>
             </p>
 
             <form onSubmit={handleSubmit} className="space-y-4">

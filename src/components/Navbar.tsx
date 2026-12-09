@@ -9,8 +9,8 @@ interface NavbarProps {
 const navLinks = [
   { label: 'About', href: '#about' },
   { label: 'Coaching', href: '#coaching' },
-  { label: 'Facilities', href: '#facilities' },
-  { label: 'Membership', href: '#membership' },
+  { label: 'Program', href: '#facilities' },
+  { label: 'Plans', href: '#membership' },
 ]
 
 export function Navbar({ onOpenTrial }: NavbarProps) {
@@ -61,10 +61,10 @@ export function Navbar({ onOpenTrial }: NavbarProps) {
         {/* Right CTAs */}
         <div className="flex items-center gap-2.5">
           <button
-            onClick={() => onOpenTrial('Free 7-Day Trial')}
+            onClick={() => onOpenTrial('1-on-1 Strategy Call')}
             className="bg-white text-[#0b0e14] hover:bg-white/90 active:scale-[0.98] transition-all text-[13px] font-semibold px-5 py-2.5 rounded-full cursor-pointer shadow-sm"
           >
-            Free Trial
+            Strategy Call
           </button>
           <button
             onClick={() => setMenuOpen((prev) => !prev)}
@@ -98,12 +98,20 @@ export function Navbar({ onOpenTrial }: NavbarProps) {
                 </a>
               ))}
               <div className="pt-3 mt-2 border-t border-white/10 flex flex-col gap-2 text-xs text-white/60">
-                <span>Los Angeles, CA · Online Worldwide</span>
+                <span>1-on-1 Online Coaching · Worldwide</span>
+                <a
+                  href="https://calendly.com/irlbuild/one-on-one-strategy-call"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-white/90 hover:underline"
+                >
+                  Book Calendly Strategy Call →
+                </a>
                 <a
                   href="https://instagram.com/first_reps_fit"
                   target="_blank"
                   rel="noreferrer"
-                  className="text-white/90 hover:underline"
+                  className="text-white/75 hover:underline"
                 >
                   @first_reps_fit
                 </a>

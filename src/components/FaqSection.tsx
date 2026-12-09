@@ -11,39 +11,39 @@ interface FaqSectionProps {
 const faqs = [
   {
     num: '01',
-    question: 'How does 1-on-1 coaching with Andre work?',
+    question: 'How does 1-on-1 coaching with André work?',
     answer:
-      'Every athlete starts with a movement screen and baseline assessment. From there, Andre builds a custom strength, hypertrophy, and conditioning block tailored to your schedule, with weekly check-ins and direct form feedback.',
+      'We start with a free 1-on-1 Strategy Call to map out your goals, schedule, and starting point. From there, André builds a beginner-friendly workout split and realistic calorie plan tailored to your life.',
   },
   {
     num: '02',
-    question: 'Can I train with First Reps if I am not in Los Angeles?',
+    question: 'Why am I not losing weight even though I cook at home?',
     answer:
-      'Yes. You can train in person at our Los Angeles club or remotely from anywhere in the world. Remote members receive the exact same structured programming, video form audits, and macro adjustments inside the app.',
+      'Hidden cooking oils, sauces, and unmeasured portions add up fast. Inside coaching, you learn simple calorie awareness and protein-first meal prep so you actually see fat-loss results without starving.',
   },
   {
     num: '03',
-    question: 'What is included in the Free 7-Day Trial?',
+    question: 'Do I need to be in shape or experienced to start?',
     answer:
-      'Your first week includes an intro consultation with Andre, full access to our strength floor and conditioning zone, a baseline body-composition scan, and a custom 7-day training plan.',
+      'Not at all — you don’t have to be ready, you just have to start. Routines are designed for beginners too, with simple exercises like T-Bar rows, chest presses, and clear form cues.',
   },
   {
     num: '04',
-    question: 'Do I need prior lifting experience to start?',
+    question: 'What happens if I fall off my routine for a few days?',
     answer:
-      'Not at all. Sessions are capped and coached closely so beginners learn safe, dialed-in barbell and dumbbell mechanics from day one, while experienced lifters push progressive overload.',
+      'Life happens. Instead of starting over from zero, André helps you reset your routine immediately with practical adjustments so one busy week never turns into quitting.',
   },
   {
     num: '05',
-    question: 'How are workouts, nutrition, and progress tracked?',
+    question: 'Do I have to give up snacks or foods I enjoy?',
     answer:
-      'Every set, rep, and load is logged in your member profile alongside monthly body-composition scans and strength benchmarks, giving you clear, measurable proof of progress.',
+      'No. You’ll learn how to fit high-protein swaps and everyday foods into your calorie budget so your plan is actually sustainable long term.',
   },
   {
     num: '06',
-    question: 'Can I switch tiers or cancel my membership anytime?',
+    question: 'How do I book my 1-on-1 Strategy Call?',
     answer:
-      'Yes. All monthly memberships are flexible with zero long-term lock-in — you can upgrade, downgrade, pause, or cancel directly from your account before your next billing cycle.',
+      'Click "Book Strategy Call" anywhere on the page to pick a time on André’s Calendly or drop your details for a quick onboarding message.',
   },
 ]
 
@@ -81,7 +81,7 @@ export function FaqSection({ onOpenTrial }: FaqSectionProps) {
           </h2>
 
           <p className="mt-5 text-[15px] leading-relaxed text-[#6b7280] max-w-[400px]">
-            Clear answers about coaching with Andre Eduardo, 1-on-1 programming, Recovery Lab access, and flexible memberships.
+            Clear answers about 1-on-1 coaching with André Eduardo, beginner-friendly workouts, calorie &amp; meal prep guidance, and strategy calls.
           </p>
 
           {/* Compact Cobalt Notched Support Card */}
@@ -90,15 +90,17 @@ export function FaqSection({ onOpenTrial }: FaqSectionProps) {
               STILL HAVE A QUESTION?
             </span>
             <p className="font-display text-lg font-medium leading-snug mb-5">
-              Talk directly with Andre&apos;s coaching team before you start.
+              Book a free 1-on-1 Strategy Call directly with André Eduardo.
             </p>
-            <button
-              onClick={() => onOpenTrial('Free Intro Consultation')}
-              className="inline-flex items-center gap-2 bg-white text-[#0b0e14] hover:bg-white/90 text-xs font-semibold px-4 py-2.5 rounded-full transition-all active:scale-[0.98] cursor-pointer"
+            <a
+              href="https://calendly.com/irlbuild/one-on-one-strategy-call"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 bg-white text-[#0b0e14] hover:bg-white/90 text-xs font-semibold px-4 py-2.5 rounded-full transition-all active:scale-[0.98]"
             >
-              <span>Book Intro Call</span>
+              <span>Book Strategy Call</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
-            </button>
+            </a>
           </div>
         </motion.div>
 

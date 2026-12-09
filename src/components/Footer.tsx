@@ -10,9 +10,9 @@ interface FooterProps {
 const navLinks = [
   { label: 'About', href: '#about' },
   { label: 'Coaching', href: '#coaching' },
-  { label: 'Facilities', href: '#facilities' },
+  { label: 'Program', href: '#facilities' },
   { label: 'Reviews', href: '#reviews' },
-  { label: 'Membership', href: '#membership' },
+  { label: 'Plans', href: '#membership' },
   { label: 'FAQ', href: '#faq' },
 ]
 
@@ -45,8 +45,8 @@ export function Footer({ onOpenTrial }: FooterProps) {
               FIRST REPS · ANDRE EDUARDO
             </span>
             <h2 className="font-display text-[32px] sm:text-[44px] lg:text-[54px] font-light tracking-[-0.035em] mt-4 max-w-2xl leading-[1.04]">
-              Ready to build real,{' '}
-              <span className="italic font-normal text-white">measurable</span> strength?
+              You don&apos;t have to be ready.{' '}
+              <span className="italic font-normal text-white">Just start.</span>
             </h2>
           </motion.div>
 
@@ -57,18 +57,20 @@ export function Footer({ onOpenTrial }: FooterProps) {
             transition={{ duration: 0.6, delay: 0.16, ease: EASE_OUT_EXPO }}
             className="flex flex-wrap items-center gap-3 w-full sm:w-auto"
           >
-            <button
-              onClick={() => onOpenTrial('Free 7-Day Trial')}
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white text-[#0b0e14] hover:bg-white/90 font-semibold text-sm px-7 py-3.5 rounded-full transition-all active:scale-[0.98] cursor-pointer shadow-lg"
+            <a
+              href="https://calendly.com/irlbuild/one-on-one-strategy-call"
+              target="_blank"
+              rel="noreferrer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white text-[#0b0e14] hover:bg-white/90 font-semibold text-sm px-7 py-3.5 rounded-full transition-all active:scale-[0.98] shadow-lg"
             >
-              <span>Start Your Free Week</span>
+              <span>Book 1-on-1 Strategy Call</span>
               <ArrowUpRight className="w-4 h-4" />
-            </button>
+            </a>
             <button
               onClick={() => onOpenTrial('1-on-1 Coaching Inquiry')}
               className="w-full sm:w-auto inline-flex items-center justify-center bg-white/10 hover:bg-white/18 border border-white/20 text-white font-medium text-sm px-6 py-3.5 rounded-full transition-all cursor-pointer"
             >
-              Book Intro Call
+              Get Custom Plan
             </button>
           </motion.div>
         </div>
@@ -94,17 +96,35 @@ export function Footer({ onOpenTrial }: FooterProps) {
               </span>
             </div>
             <p className="text-sm leading-relaxed text-white/70 max-w-sm mb-5">
-              Strength, hypertrophy, and conditioning coached personally by Andre Eduardo. Built for lifters who want measurable progress.
+              1-on-1 online fitness &amp; nutrition coaching by André Eduardo. Beginner-friendly workouts, simple meal prep, and real accountability.
             </p>
-            <a
-              href="https://instagram.com/first_reps_fit"
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2 text-xs font-medium text-white/85 hover:text-white bg-white/10 hover:bg-white/15 border border-white/15 px-3.5 py-2 rounded-full transition-colors"
-            >
-              <Instagram className="w-3.5 h-3.5" />
-              <span>@first_reps_fit</span>
-            </a>
+            <div className="flex flex-wrap items-center gap-2">
+              <a
+                href="https://instagram.com/first_reps_fit"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 text-xs font-medium text-white/85 hover:text-white bg-white/10 hover:bg-white/15 border border-white/15 px-3.5 py-2 rounded-full transition-colors"
+              >
+                <Instagram className="w-3.5 h-3.5" />
+                <span>@first_reps_fit</span>
+              </a>
+              <a
+                href="https://youtube.com/@firstrepsfit"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-medium text-white/85 hover:text-white bg-white/10 hover:bg-white/15 border border-white/15 px-3.5 py-2 rounded-full transition-colors"
+              >
+                <span>YouTube</span>
+              </a>
+              <a
+                href="https://tiktok.com/@firstrepsfit"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-medium text-white/85 hover:text-white bg-white/10 hover:bg-white/15 border border-white/15 px-3.5 py-2 rounded-full transition-colors"
+              >
+                <span>TikTok</span>
+              </a>
+            </div>
           </motion.div>
 
           {/* Navigation Column */}
@@ -129,7 +149,7 @@ export function Footer({ onOpenTrial }: FooterProps) {
             </ul>
           </motion.div>
 
-          {/* Hours & Location Column */}
+          {/* Coaching & Availability Column */}
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -138,20 +158,20 @@ export function Footer({ onOpenTrial }: FooterProps) {
             className="lg:col-span-4 space-y-4 text-sm text-white/80"
           >
             <h3 className="text-[11px] font-semibold uppercase tracking-[0.14em] text-white/50 mb-4">
-              Club &amp; Hours
+              Coaching &amp; Calls
             </h3>
             <div className="flex items-start gap-2.5">
               <MapPin className="w-4 h-4 text-[#60a5fa] shrink-0 mt-0.5" />
               <div>
-                <div className="font-medium text-white">Los Angeles, CA</div>
-                <div className="text-xs text-white/65">In-person club &amp; 1-on-1 online coaching worldwide</div>
+                <div className="font-medium text-white">1-on-1 Online Worldwide</div>
+                <div className="text-xs text-white/65">Train at your own gym or home with custom guidance</div>
               </div>
             </div>
             <div className="flex items-start gap-2.5">
               <Clock className="w-4 h-4 text-[#60a5fa] shrink-0 mt-0.5" />
               <div>
-                <div className="font-medium text-white">Open 24/7 for Members</div>
-                <div className="text-xs text-white/65">Coached floor daily · 5:00 AM – 11:00 PM</div>
+                <div className="font-medium text-white">Strategy Calls via Calendly</div>
+                <div className="text-xs text-white/65">Pick a 1-on-1 slot directly to map your fitness goals</div>
               </div>
             </div>
           </motion.div>
